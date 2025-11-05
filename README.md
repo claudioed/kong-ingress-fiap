@@ -1,5 +1,7 @@
 # Passos para instalacao do kong
 
+> Para instruções sobre como criar um cluster local com Kind, consulte [README_KIND.md](README_KIND.md)
+
 ## Instalando Kong via Helm
 ```shell
 helm repo add kong https://charts.konghq.com
